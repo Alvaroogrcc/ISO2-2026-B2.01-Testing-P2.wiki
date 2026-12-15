@@ -1,4 +1,4 @@
-# ISO2-2026-B2.01-Testing-P3 — Riego Invernadero
+# ISO2-2026-B2.01-Testing-P2 — Becas
 
 Wiki del proyecto. Los resultados de las pruebas (Surefire y JaCoCo) están en [[Testing|Resultados de testing]].
 
